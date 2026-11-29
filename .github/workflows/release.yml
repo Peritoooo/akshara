@@ -57,7 +57,7 @@ jobs:
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 
       - name: Build installers
-        run: npx electron-builder ${{ matrix.command }} --publish never
+        run: npx electron-builder --config config/electron-builder.yml ${{ matrix.command }} --publish never
         env:
           # Unsigned builds until signing certificates are added to the repo.
           CSC_IDENTITY_AUTO_DISCOVERY: "false"

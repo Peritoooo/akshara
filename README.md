@@ -321,7 +321,12 @@ electron/
   preload.cjs        Small context-isolated bridge
   authLink.cjs       akshara:// argument parsing
   updater.cjs        Which builds can self-update
+config/              Vite, TypeScript, and electron-builder configuration
 supabase/migrations/ Schema, RLS policies, and the delete_account() RPC
+site/                Static landing page served by GitHub Pages
+docs/                Brand assets and screenshots used in this README
+build/               Installer icons and signing resources
+scripts/             Packaging hooks
 tests/               Smoke suite (browser) and Electron E2E suite
 ```
 
@@ -394,8 +399,8 @@ maintained by triggers.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: see
-[SECURITY.md](SECURITY.md).
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md). Security issues: see
+[SECURITY.md](.github/SECURITY.md).
 
 ## License
 

@@ -19,6 +19,8 @@ const CHROME_CANDIDATES = [
 
 before(async () => {
   server = await createServer({
+    // The Vite config lives in config/, so point at it explicitly.
+    configFile: fileURLToPath(new URL("../config/vite.config.ts", import.meta.url)),
     // Smoke tests exercise the local-only app; skip .env.local so a Supabase
     // project configured for development does not gate the library behind auth.
     envDir: false,
